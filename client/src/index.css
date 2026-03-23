@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased;
+  }
+}
+
+@layer components {
+  /* Reusable card */
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-slate-100 p-6;
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply bg-teal-600 hover:bg-teal-700 text-white font-medium px-5 py-2.5 rounded-xl
+           transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed
+           flex items-center justify-center gap-2;
+  }
+
+  /* Secondary button */
+  .btn-secondary {
+    @apply bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-5 py-2.5 rounded-xl
+           transition-colors duration-150;
+  }
+
+  /* Form input */
+  .input {
+    @apply w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm
+           focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent
+           placeholder:text-slate-400 transition-shadow;
+  }
+
+  /* Form label */
+  .label {
+    @apply block text-sm font-medium text-slate-700 mb-1.5;
+  }
+
+  /* Error text */
+  .error-text {
+    @apply text-red-500 text-sm mt-1;
+  }
+}
